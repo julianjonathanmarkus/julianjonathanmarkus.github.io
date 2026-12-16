@@ -9,7 +9,7 @@ author_profile: true
 
 **Publications: Papers Under Revision**
 
-Markus, J.J., Hewett, R., Leroy, H., Gangé, M., Van de Broeck, A.: “Negative Consequences of Worker Autonomy”.
+Markus, J.J., Hewett, R., Gangé, M., Leroy, H., Van de Broeck, A.: “Negative Consequences of Worker Autonomy”.
 Under review: Journal of Management
 
   _Worker autonomy has benefits for individuals, organizations, and society. Yet, there is substantial empirical evidence that high autonomy may sometimes have negative consequences. We review this body of work to highlight five narratives for the negative consequences of autonomy: it can be a burden, it can allow unethical or immoral actions, it can require trade-offs, autonomy and control can be paradoxical, and autonomy is not universally experienced in the same way. We suggest that alternative lenses of autonomy – as independence or volition – change the mechanisms that explain these narratives. Together, this has implications for how we understand the outcomes related of worker autonomy. Our resulting theoretical model suggests that different strategies should be employed to enable autonomy to maximize the positive outcomes while mitigating the negative. We suggest that, because there is not a shared understanding of what we mean when we say autonomy, future research should make assumptions about what autonomy is and how it functions explicit.  _
