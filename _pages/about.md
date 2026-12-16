@@ -16,27 +16,26 @@ I’m **Julian Jonathan (JJ) Markus**, a Ph.D. candidate at **WU Vienna Universi
 ## Motivation of work
 The central question that motivates my work is: how we can improve organizations for the sake of employees and, consequently, drive organizational success.
 
-Theoretically, I study problems through lenses of organizational design and organizational behavior at the organizational, group, and individual levels. My  portfolio revolves primarily around the phenomenon of the managerial hierarchy studying how the organizations we create shape the behavior of people within them — and vice versa.
+Theoretically, I study problems related to organizational design and organizational behavior, studying how the organizations we create shape the behavior of people within them — and vice versa.. I am particularly interested in the concept of autonomy in the context of  contemporary organizing.
 
-Beyond my core research, I am involved in a range of projects focused on problems for workers in organizations, studying decentralization, feedback, leadership, and research impact.
+Beyond my core research, I am involved in a range of projects focused on for example, decentralization, feedback, leadership, and research impact.
 
 ---
 
 ## My doctoral thesis 
-My doctoral research asks how the managerial hierarchy can be distributed and what the implications are for workers.
+My doctoral thesis focuses on organizations designed to provide high autonomy to workers.  
 
 Committee: Phillip C. Nell, Christopher Lettl, Rebecca Hewett
 
-(working) Title: Distributing Managerial Hierarchy: Exploring Drivers, Mechanisms, and Consequences of Self-Managed Organizational Designs
+(working) Title: Autonomy at work: Drivers, Mechanisms, and Consequences in Contemporary Organizing
 
 Projects:
-1. Negative outcomes of high worker autonomy  
-2. Founder ideologies for self-management
-3. Strategic exploration and exploitation by workers in self-managing organizations  
-4. The relationship between performance management and hierarchies
+1. Rethinking the Negative Consequences of Worker Autonomy: Volition and Independence as Alternative Lenses (literature review)
+2. I do it for them: Leader motivations to design high autonomy organizations (comparative case study)
+3. Setting boundaries: A worker-Centric perspective on high autonomy at work (comparative case study)
+4. Motivating with autonomy: A field experiment on the influence of distance in managerial hierarchies on relative performance information effects (field experiment)
 
-Status: 
-The thesis proposal is currently being reviewed and will be made available in due course.
+(further details can be found on the research page)
 
 ---
 
