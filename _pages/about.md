@@ -35,8 +35,6 @@ Projects:
 3. Setting boundaries: A worker-Centric perspective on high autonomy at work (comparative case study)
 4. Motivating with autonomy: A field experiment on the influence of distance in managerial hierarchies on relative performance information effects (field experiment)
 
-(further details can be found on the research page)
-
 ---
 
 ## Practice impact & partnerships
